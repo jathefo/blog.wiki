@@ -1,6 +1,7 @@
 # 1. shadowsocks安装与设置
 参考如下安装指南：
 https://github.com/shadowsocks/shadowsocks-qt5/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97
+
 设置其实也很简单，如下：
 
 ![](images/pic1.png)
