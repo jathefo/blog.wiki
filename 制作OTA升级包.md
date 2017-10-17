@@ -10,6 +10,6 @@
   编译完成后再运行如下命令制作升级包：  
   $./build/tools/releasetools/ota_from_target_files ./dist_output/[your-product-name]-target_files-eng.[your-name].zip ./dist_output/update.zip  
   这样在dist_output目录下就生成了update.zip升级包  
-  在recovery模式下将update.zip升级包sideload到手机端就可以完成升级过程。  
+  。  
 
 未完待续。。。
